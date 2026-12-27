@@ -13,6 +13,6 @@ consolidation, data-quality auditing, customer segmentation, visualizations, and
 2. Run 'main.py'.
 
 ## Full Project & Dashboard
-Complete Project & Dashboard (without '.venv', '.idea', or '_pycache_'), raw datasets, charts, and '.pbix': Available on request(Drive link to be added).
-
+Complete Project & Dashboard (without '.venv', '.idea', or '_pycache_'), raw datasets, charts, and '.pbix'.
+[View Full Project & Dashboard on Google Drive (https://drive.google.com/drive/folders/1mxD1nMsqtHcSZTXDtLwASiPs1CNNZPn_?usp=drive_link)
 
