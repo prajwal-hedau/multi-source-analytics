@@ -1,6 +1,6 @@
 # multi-source Data Ingestion & Analytics
 
-End-to-End Python and Pandas data analytics pipeline covering multi-format ingestion(**CSV**, **PSV**, **JSON**, and **XML**), 
+End-to-End Python and Pandas data analytics pipeline covering multi-format ingestion (**CSV**, **PSV**, **JSON**, and **XML**), 
 consolidation, data-quality auditing, customer segmentation, visualizations, and Power BI reporting.
 
 ## Scope & Source
@@ -14,5 +14,5 @@ consolidation, data-quality auditing, customer segmentation, visualizations, and
 
 ## Full Project & Dashboard
 Complete Project & Dashboard (without '.venv', '.idea', or '_pycache_'), raw datasets, charts, and '.pbix'.
-[View Full Project & Dashboard on Google Drive] (https://drive.google.com/drive/folders/1mxD1nMsqtHcSZTXDtLwASiPs1CNNZPn_?usp=drive_link)
+[View Full Project & Dashboard on Google Drive](https://drive.google.com/drive/folders/1mxD1nMsqtHcSZTXDtLwASiPs1CNNZPn_?usp=drive_link)
 
